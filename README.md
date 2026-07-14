@@ -119,7 +119,9 @@ streamlit run app.py
 
 ## 📸 Dashboard Preview
 
-(Add screenshots here)
+(The screenshot below shows the Customer Segmentation & Churn Analytics dashboard.
+
+![Dashboard Preview](images/dashboard.png))
 
 ---
 
