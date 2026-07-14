@@ -5,7 +5,7 @@ A Streamlit dashboard that analyzes customer churn patterns using a European ban
 ## 🚀 Live Demo
 
 **Streamlit App:**  
-(Paste your Streamlit app link here)
+(https://customer-segmentation-churn-analytics-5z7avr6tdfebgtylgvh7tj.streamlit.app/)
 
 ## 💻 GitHub Repository
 
